@@ -1,0 +1,15 @@
+**/.dist
+**/node_modules
+**/.vercel
+**/.astro
+
+pnpm-lock.yaml
+
+**/*.json
+**/*.js
+**/*.ts
+**/*.tsx
+**/*.jsx
+**/*.mjs
+**/*.cjs
+**/*.css
